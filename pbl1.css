@@ -1,0 +1,249 @@
+
+/* #head1{height: 70px;} 
+#head1 h1{display: inline-block; position: relative; bottom: 25px; 
+    left: 10px; color:rgb(24, 157, 210);margin: 0px;}
+
+.opt{display: inline-block; text-align: center;  margin: 0px; padding: 0px;}
+.opt h3{margin: 0px; padding: 0px;}
+.opt:hover{border-bottom: 2px solid rgb(26, 148, 196); }
+#opts{position: relative; bottom: 40px; left: 700px; width: 450px; display: flex; justify-content:space-between; }
+.hedim{ display: inline-block; padding: 5px; background-color: rgb(128, 128, 128,0.1);
+     border: 5px solid rgb(128, 128, 128,0.4); border-radius: 50%;}
+.hedim:hover{background-color: rgb(128, 128, 128,0.5); border: 5px solid rgb(26, 148, 196);}
+.opt h5{margin: 1px;}
+#head2{height:40px;  display: flex;align-items: center;
+     background-color: rgb(26, 148, 196); position: relative; top: 5px; border-radius: 5px;}
+button{background-color: rgb(255, 165, 0);  border-radius: 0px 5px 5px 0px; height:27px; border: none;}
+#head2 input{height: 25px;  border-radius: 5px 0px 0px 5px; text-align: center; width: 300px; border: none;}
+#sec{ background-color: rgb(26, 148, s196,09); position: relative; left: 40px;}
+#flow{height: 35px; border-bottom: 1px solid black;}
+#bod{text-align: center; display: inline-block;}
+#row1{position: absolute; right: 0px; top: 230px;}
+.law div{border: 1px solid rgb(26, 148, 196); width:216px ; height:auto; padding: 30px; border-radius: 10px; text-align: center;}
+.law {display: flex; width: 82%; justify-content: space-around; margin-top: 20px; }
+.law div h4{margin: 10px;}
+.law div p{margin: 10px;}
+.imgs{display: inline-block;position: absolute; top: 27%; left: 0%;  width: auto; height: 50px; }
+.imgs img{ width: 1200px; height: 430px;} 
+#row2{position:absolute; right: 0px; top: 490px;}
+.law div:hover{background-color: rgb(128, 128, 128,0.2);}
+#back{ position: relative; bottom: 53px; left: 65px;}
+#back h3{display: inline-block; padding-right: 5px;}
+#all{visibility:hidden;}
+#col{width: 200px;; height: 400px; padding: 0px; position: relative; top: 25px; display: none;  }
+#col h3{margin: 15px 0px 15px 0px; padding:15px 0px 15px 0px ;
+      border-bottom: 2px solid rgb(128, 128, 128,0.6);}
+#all h2{ display: inline-block; position: absolute; top: 28%; left: 50%;}
+#col h2{display: inline-block; margin: 5px; position: relative; left: 10px; border-bottom: 5px solid rgb(128, 128, 128,0.6)}
+#col li:hover{background-color: rgb(128, 128, 128,0.5); border-radius: 7px; padding-left: 5px;}
+a{text-decoration: none; color: black;}
+#mainc{border: 3px solid rgb(255, 0, 255,0.5); width:280px; height:fit-content; position: absolute; top: 35%; left: 40%; border-radius:15px;}
+
+*/
+/* 🌐 Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f7faff;
+  color: #222;
+  overflow-x: hidden;
+}
+
+/* 🔹 Header */
+#head1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #0066ff, #0099ff);
+  padding: 10px 60px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+#head1 img {
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+#head1 img:hover {
+  transform: scale(1.1);
+}
+
+#head1 h1 {
+  color: #ffffff;
+  letter-spacing: 1.5px;
+  font-size: 2rem;
+  font-weight: 600;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+/* 🔹 Navigation */
+#opts {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+}
+
+.opt {
+  transition: transform 0.3s ease, border-bottom 0.3s ease;
+}
+
+.opt a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.opt h3 {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.opt:hover {
+  transform: translateY(-3px);
+  border-bottom: 2px solid #ffe066;
+}
+
+/* 🔹 Search Bar */
+#head2 {
+  background-color: #0077ff;
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0 0 10px 10px;
+}
+
+#sec {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1s ease-in;
+}
+
+#sech {
+  border: none;
+  outline: none;
+  padding: 10px 15px;
+  width: 320px;
+  font-size: 1rem;
+}
+
+button {
+  background: linear-gradient(90deg, #005eff, #00a2ff);
+  border: none;
+  color: #fff;
+  padding: 10px 18px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+button:hover {
+  background: #0033aa;
+}
+
+/* 🔹 Floating Section */
+#flow {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 10px 30px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+#flow img {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+#flow img:hover {
+  transform: rotate(90deg);
+}
+
+#back h3 {
+  color: #005eff;
+  display: inline-block;
+  margin-left: 10px;
+  transition: color 0.3s;
+}
+#back h3:hover {
+  color: #0099ff;
+}
+
+/* 🔹 Main Section */
+#flow2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 40px 60px;
+  animation: fadeInUp 1s ease-in;
+}
+
+#col {
+  width: 260px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+#col:hover {
+  transform: translateY(-5px);
+}
+
+#col h2 {
+  color: #005eff;
+  border-bottom: 3px solid #0077ff;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+#col ul {
+  list-style: none;
+}
+#col li {
+  margin: 12px 0;
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.2s;
+}
+#col li:hover {
+  background-color: rgba(0, 153, 255, 0.1);
+  transform: translateX(5px);
+}
+
+.imgs {
+  flex: 1;
+  text-align: right;
+}
+#mainimgs {
+  max-width: 950px;
+  width: 90%;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.5s ease;
+}
+#mainimgs:hover {
+  transform: scale(1.03);
+}
+
+/* 🔹 Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
